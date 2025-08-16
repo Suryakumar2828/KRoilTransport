@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lorry Tanker Booking</title>
+  <link rel="stylesheet" href="Css/krstyle.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('Assets/road2.jpg');
+      background-size: cover;
+      background-position: center;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .booking-container {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 450px;
+      backdrop-filter: blur(8px);
+    }
+    .booking-container h1 {
+      text-align: center;
+      color: #004080;
+      margin-bottom: 20px;
+    }
+    form label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    form input,
+    form select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    form input[type="submit"] {
+      background-color: #004080;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    form input[type="submit"]:hover {
+      background-color: white;
+      color: #004080;
+      border: 1px solid #004080;
+    }
+    #fixedButton {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      padding: 15px 25px;
+      background-color: #004080;
+      color: #fff;
+      border: none;
+      border-radius: 100px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    #fixedButton:hover {
+      background-color: white;
+      color: #004080;
+      transition: 0.25s;
+      border: 1px solid #004080;
+    }
+  </style>
+</head>
+<body>
+  <div class="booking-container">
+    <h1>Lorry Tanker Booking</h1>
+    <form action="booked.html" method="post">
+      <label for="from">From:</label>
+      <input type="text" id="from" name="from" placeholder="Enter starting location" required>
+
+      <label for="to">To:</label>
+      <input type="text" id="to" name="to" placeholder="Enter destination" required>
+
+      <label for="capacity">Capacity:</label>
+      <select id="capacity" name="capacity" required>
+        <option value="" disabled selected>Choose capacity</option>
+        <option value="25000">25,000 liters</option>
+        <option value="35000">35,000 liters</option>
+      </select>
+
+      <label for="tank-type">Tank Type:</label>
+      <select id="tank-type" name="tank-type" required>
+        <option value="" disabled selected>Select tank type</option>
+        <option value="IRON">Iron</option>
+        <option value="STAINLESS STEEL">Stainless Steel</option>
+      </select>
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <input type="submit" value="Check Availability">
+    </form>
+  </div>
+  
+  <button id="fixedButton">Call NOW</button>
+</body>
+</html>
